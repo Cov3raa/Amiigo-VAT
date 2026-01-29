@@ -14,16 +14,10 @@ function Scene() {
   if (!meshNode) return null
 
   return (
-    <VATModel
-      geometry={meshNode.geometry}
-      positionMapUrl="/Character.001_vat.exr"
-      normalMapUrl="/Character.001_vnrm.exr"
-      totalFrames={211}
-      fps={30}
-      remapMin={[-0.1, -0.1, -0.1]}
-      remapMax={[0.1, 0.1, 0.1]}
-      scale={20}
-    />
+    // Debug: Render static mesh to verify geometry
+    <mesh geometry={meshNode.geometry} scale={20}>
+      <meshStandardMaterial color="hotpink" wireframe={false} />
+    </mesh>
   )
 }
 
